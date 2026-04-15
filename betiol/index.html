@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aforja Suplementos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="store">
+    <!-- TOP BAR -->
+    <div class="top-bar">FRETE GRÁTIS ACIMA DE R$199 · USE O CUPOM: FORJA10 · PARCELE EM ATÉ 12X</div>
+  
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7L12 2z" stroke-width="1.5" stroke="white" fill="rgba(255,255,255,0.2)"/><path d="M12 8v8M8 10l4-2 4 2" stroke="white" stroke-width="1.5"/></svg>
+          </div>
+          <div class="logo-text">AFORJA<span>SUPLEMENTOS</span></div>
+        </a>
+        <div class="search">
+          <svg class="search-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#888" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input id="search-input" type="text" placeholder="Buscar whey, creatina, pré-treino...">
+        </div>
+        <div class="header-actions">
+          <a href="account.html" class="hbtn account-link">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Conta
+          </a>
+          <button id="logout-header-btn" class="hbtn logout-btn" type="button" style="display:none;">Sair</button>
+          <a href="cart.html" class="hbtn cart-badge">
+            <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <div class="badge">3</div>
+            Carrinho
+          </a>
+        </div>
+      </div>
+      <nav class="nav">
+        <div class="nav-inner">
+          <a class="nav-link active" href="index.html">Ofertas</a>
+          <a class="nav-link" href="category.html?category=Whey%20Protein" data-category="Whey Protein">Whey Protein</a>
+          <a class="nav-link" href="category.html?category=Creatina" data-category="Creatina">Creatina</a>
+          <a class="nav-link" href="category.html?category=Pr%C3%A9-Treinos" data-category="Pré-Treinos">Pré-Treino</a>
+          <a class="nav-link" href="category.html?category=Vitaminas" data-category="Vitaminas">Vitaminas</a>
+          <a class="nav-link" href="category.html?category=Todos" data-category="Todos">Combos</a>
+          <a class="nav-link" href="category.html?category=Emagrecimento" data-category="Emagrecimento">Emagrecimento</a>
+          <a class="nav-link" href="category.html?category=Todos" data-category="Todos">Blog</a>
+        </div>
+      </nav>
+    </header>
+  
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-accent"></div>
+      <div class="hero-content">
+        <div class="hero-tag">PERFORMANCE EXTREMA</div>
+        <h1>Forje sua<br><span>Melhor Versão</span></h1>
+        <p>Suplementos premium para quem leva o treino a sério. Resultados reais, ingredientes de alta qualidade.</p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="sendPrompt('Quero ver os produtos mais vendidos da Aforja Suplementos')">Ver Mais Vendidos</button>
+          <button class="btn-outline" onclick="sendPrompt('Qual suplemento é ideal para ganho de massa muscular?')">Qual é o ideal para mim?  ↗</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>+15mil</strong><span>Clientes</span></div>
+          <div class="hero-stat"><strong>4.9★</strong><span>Avaliação</span></div>
+          <div class="hero-stat"><strong>100%</strong><span>Garantido</span></div>
+          <div class="hero-stat"><strong>Entrega</strong><span>em 24-48h</span></div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- CATEGORIES -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-title">Categorias</div>
+        <a href="javascript:void(0)" class="see-all">Ver todas →</a>
+      </div>
+      <div class="cats">
+        <div class="cat active" data-category="Whey Protein">
+          <div class="cat-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Whey Protein</h3>
+          <p>32 produtos</p>
+        </div>
+        <div class="cat" data-category="Creatina">
+          <div class="cat-icon">
+            <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Creatina</h3>
+          <p>18 produtos</p>
+        </div>
+        <div class="cat" data-category="Pré-Treinos">
+          <div class="cat-icon">
+            <svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+          </div>
+          <h3>Pré-Treinos</h3>
+          <p>24 produtos</p>
+        </div>
+        <div class="cat" data-category="Vitaminas">
+          <div class="cat-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Vitaminas</h3>
+          <p>41 produtos</p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- PRODUCTS -->
+    <div class="section" style="padding-top:0">
+      <div class="section-header">
+        <div class="section-title">Mais Vendidos</div>
+        <a href="javascript:void(0)" class="see-all">Ver todos →</a>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="Todos">Todos</button>
+        <button class="filter-btn" data-filter="Ganho de massa">Ganho de massa</button>
+        <button class="filter-btn" data-filter="Emagrecimento">Emagrecimento</button>
+        <button class="filter-btn" data-filter="Foco e energia">Foco e energia</button>
+        <button class="filter-btn" data-filter="Resistência">Resistência</button>
+        <button class="filter-btn" data-filter="Saúde geral">Saúde geral</button>
+      </div>
+      <div id="product-list" class="products"></div>
+    </div>
+  
+    <!-- COMBOS -->
+    <div class="combos">
+      <div class="combos-inner">
+        <div class="section-header">
+          <div class="section-title" style="color:white">Combos Promocionais</div>
+          <a href="javascript:void(0)" class="see-all">Ver todos →</a>
+        </div>
+              <br>
+      <br>
+      <br>
+        <div class="combo-grid">
+          <div class="combo-card">
+            <div style="display:flex;gap:6px">
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#C0392B,#7b1208)"></div>
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#1a1a1a,#3d3d3d)"></div>
+            </div>
+            <div class="combo-info">
+              <div class="combo-tag">COMBO POPULAR</div>
+              <div class="combo-name">Whey + Creatina</div>
+              <div class="combo-save">Economize R$ 59</div>
+              <div class="combo-price">R$ 249</div>
+            </div>
+          </div>
+          <div class="combo-card">
+            <div style="display:flex;gap:6px">
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#922B21,#2d0a07)"></div>
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#1a4a2e,#0d2618)"></div>
+            </div>
+            <div class="combo-info">
+              <div class="combo-tag">COMBO PERFORMANCE</div>
+              <div class="combo-name">Pré-Treino + Vitaminas</div>
+              <div class="combo-save">Economize R$ 49</div>
+              <div class="combo-price">R$ 179</div>
+            </div>
+          </div>
+          <div class="combo-card" style="border-color:var(--red)">
+            <div style="display:flex;gap:6px">
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#C0392B,#7b1208)"></div>
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#922B21,#2d0a07)"></div>
+              <div class="combo-thumb" style="background:linear-gradient(160deg,#1a1a1a,#3d3d3d)"></div>
+            </div>
+            <div class="combo-info">
+              <div class="combo-tag" style="color:#f5a623">★ COMBO COMPLETO</div>
+              <div class="combo-name">Whey + Pré + Creatina</div>
+              <div class="combo-save">Economize R$ 119</div>
+              <div class="combo-price">R$ 349</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+  
+    <!-- REVIEWS -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-title">Avaliações dos Clientes</div>
+        <a href="javascript:void(0)" class="see-all">Ver todas →</a>
+      </div>
+      <div class="reviews-row">
+        <div class="reviews-carousel">
+          <div class="review-card">
+            <div class="review-header">
+              <div class="review-avatar">MR</div>
+              <div>
+                <div class="review-name">Marcos R.</div>
+                <div class="stars" style="margin:2px 0 0"><span class="star" style="font-size:10px">★★★★★</span></div>
+                <div class="review-date">12 de abril</div>
+              </div>
+            </div>
+            <div class="review-text">"Melhor whey que já tomei. Solubilidade incrível e o sabor chocolate amargo é viciante!"</div>
+            <div class="review-product">Whey Protein 3x Blend</div>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="review-avatar" style="background:#1a4a2e">AK</div>
+              <div>
+                <div class="review-name">Ana K.</div>
+                <div class="stars" style="margin:2px 0 0"><span class="star" style="font-size:10px">★★★★★</span></div>
+                <div class="review-date">8 de abril</div>
+              </div>
+            </div>
+            <div class="review-text">"Creatina de altíssima qualidade. Senti diferença na força já na primeira semana!"</div>
+            <div class="review-product">Creatina Monohidratada</div>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="review-avatar" style="background:#444">LS</div>
+              <div>
+                <div class="review-name">Lucas S.</div>
+                <div class="stars" style="margin:2px 0 0"><span class="star" style="font-size:10px">★★★★★</span></div>
+                <div class="review-date">5 de abril</div>
+              </div>
+            </div>
+            <div class="review-text">"O pré-treino BRUTAL é outro nível. Foco e energia sem aquele nervosismo. Recomendo!"</div>
+            <div class="review-product">Pré-Treino BRUTAL</div>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="review-avatar" style="background:#7b1208">JM</div>
+              <div>
+                <div class="review-name">Julia M.</div>
+                <div class="stars" style="margin:2px 0 0"><span class="star" style="font-size:10px">★★★★★</span></div>
+                <div class="review-date">2 de abril</div>
+              </div>
+            </div>
+            <div class="review-text">"Entrega super rápida e o atendimento foi excelente. Sempre volto a comprar aqui!"</div>
+            <div class="review-product">Combo Whey + Creatina</div>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="review-avatar" style="background:#20412b">FT</div>
+              <div>
+                <div class="review-name">Felipe T.</div>
+                <div class="stars" style="margin:2px 0 0"><span class="star" style="font-size:10px">★★★★</span><span class="star" style="color:#ddd;font-size:10px">★</span></div>
+                <div class="review-date">28 de março</div>
+              </div>
+            </div>
+            <div class="review-text">"A creatina realmente funcionou. Mais força e menos fadiga depois dos treinos."</div>
+            <div class="review-product">Creatina Monohidratada</div>
+          </div>
+          <div class="review-card">
+            <div class="review-header">
+              <div class="review-avatar" style="background:#2c2c72">VA</div>
+              <div>
+                <div class="review-name">Vanessa A.</div>
+                <div class="stars" style="margin:2px 0 0"><span class="star" style="font-size:10px">★★★★★</span></div>
+                <div class="review-date">22 de março</div>
+              </div>
+            </div>
+            <div class="review-text">"O whey tem sabor ótimo e é muito cremoso. Perfeito para o meu pós-treino."</div>
+            <div class="review-product">Whey Protein Sabor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <br>
+
+
+    <!-- TRUST STRIP -->
+    <div class="checkout-strip">
+      <div class="strip-inner">
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span><strong>Compra 100% segura</strong>SSL e pagamento criptografado</span>
+        </div>
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <span><strong>Entrega em 24-48h</strong>Para todo o Brasil</span>
+        </div>
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span><strong>Troca garantida</strong>30 dias sem burocracia</span>
+        </div>
+        <div class="strip-item">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.07 13a19.79 19.79 0 0 1-3-8.59 2 2 0 0 1 1.98-2.18h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l1.02-1.02a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7a2 2 0 0 1 1.72 2z"/></svg>
+          <span><strong>Suporte especializado</strong>Nutricionistas online</span>
+        </div>
+      </div>
+    </div>
+  
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4>Aforja Suplementos</h4>
+          <p style="color:#555;font-size:12px;line-height:1.6">Suplementos de alta performance para quem leva o treino a sério.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Produtos</h4>
+          <a href="#">Whey Protein</a>
+          <a href="#">Creatina</a>
+          <a href="#">Pré-Treinos</a>
+          <a href="#">Vitaminas</a>
+          <a href="#">Combos</a>
+        </div>
+        <div class="footer-col">
+          <h4>Ajuda</h4>
+          <a href="#">Meus pedidos</a>
+          <a href="#">Trocas e devoluções</a>
+          <a href="#">Cálculo de frete</a>
+          <a href="#">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#">Sobre nós</a>
+          <a href="#">Blog</a>
+          <a href="#">Afiliados</a>
+          <a href="#">Política de privacidade</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Aforja Suplementos. CNPJ 00.000.000/0001-00</p>
+        <div class="payment-icons">
+          <div class="pay-icon">VISA</div>
+          <div class="pay-icon">MASTER</div>
+          <div class="pay-icon">PIX</div>
+          <div class="pay-icon">BOLETO</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="app.js" defer></script>
+</body>
+</html>
+

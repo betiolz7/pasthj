@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Conta | Aforja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="account-page">
+  <div class="page-container">
+    <header class="header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7L12 2z" stroke-width="1.5" stroke="white" fill="rgba(255,255,255,0.2)"/><path d="M12 8v8M8 10l4-2 4 2" stroke="white" stroke-width="1.5"/></svg>
+          </div>
+          <div class="logo-text">AFORJA<span>SUPLEMENTOS</span></div>
+        </a>
+        <div class="header-actions">
+          <a href="account.html" class="hbtn account-link">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Conta
+          </a>
+          <button id="logout-header-btn" class="hbtn logout-btn" type="button" style="display:none;">Sair</button>
+          <a href="cart.html" class="hbtn cart-badge">
+            <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <div class="badge">0</div>
+            Carrinho
+          </a>
+        </div>
+      </div>
+      <nav class="nav">
+        <div class="nav-inner">
+          <a class="nav-link" href="index.html">Ofertas</a>
+          <a class="nav-link" href="category.html?category=Whey%20Protein">Whey Protein</a>
+          <a class="nav-link" href="category.html?category=Creatina">Creatina</a>
+          <a class="nav-link" href="category.html?category=Pr%C3%A9-Treinos">Pré-Treino</a>
+          <a class="nav-link" href="category.html?category=Vitaminas">Vitaminas</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="section">
+      <div class="section-header">
+        <div class="section-title">Minha Conta</div>
+        <a href="index.html" class="see-all">Continuar comprando →</a>
+      </div>
+      <div class="account-grid">
+        <div class="account-card">
+          <div class="account-welcome">
+            <h2>Bem-vindo, <span id="account-name">Cliente</span></h2>
+            <p>Use sua conta para acompanhar pedidos, salvar favoritos e finalizar compras.</p>
+          </div>
+          <div class="account-actions">
+            <button id="logout-btn" class="btn-outline">Sair</button>
+          </div>
+        </div>
+        <div class="account-card">
+          <h3>Últimos itens adicionados</h3>
+          <div id="account-orders" class="account-orders"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Aforja</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="checkout-page">
+  <div class="page-container">
+    <header class="header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7L12 2z" stroke-width="1.5" stroke="white" fill="rgba(255,255,255,0.2)"/><path d="M12 8v8M8 10l4-2 4 2" stroke="white" stroke-width="1.5"/></svg>
+          </div>
+          <div class="logo-text">AFORJA<span>SUPLEMENTOS</span></div>
+        </a>
+        <div class="search">
+          <svg class="search-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#888" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="text" placeholder="Buscar whey, creatina, pré-treino..." disabled>
+        </div>
+        <div class="header-actions">
+          <a href="account.html" class="hbtn account-link">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Conta
+          </a>
+          <button id="logout-header-btn" class="hbtn logout-btn" type="button" style="display:none;">Sair</button>
+          <a href="cart.html" class="hbtn cart-badge">
+            <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <div class="badge">0</div>
+            Carrinho
+          </a>
+        </div>
+      </div>
+      <nav class="nav">
+        <div class="nav-inner">
+          <a class="nav-link" href="index.html">Ofertas</a>
+          <a class="nav-link" href="category.html?category=Whey%20Protein">Whey Protein</a>
+          <a class="nav-link" href="category.html?category=Creatina">Creatina</a>
+          <a class="nav-link" href="category.html?category=Pr%C3%A9-Treinos">Pré-Treino</a>
+          <a class="nav-link" href="category.html?category=Vitaminas">Vitaminas</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="section checkout-section">
+      <div class="section-header">
+        <div class="section-title">Finalizar compra</div>
+        <a href="cart.html" class="see-all">Voltar ao carrinho →</a>
+      </div>
+      <div class="checkout-grid">
+        <section id="checkout-summary" class="checkout-summary card"></section>
+        <section class="checkout-form card">
+          <div class="section-subtitle">Informações de entrega</div>
+          <form id="checkout-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Nome completo</label>
+                <input id="full-name" type="text" placeholder="João da Silva" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="seu@email.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cep">CEP</label>
+                <input id="cep" type="text" placeholder="12345-678" required>
+              </div>
+              <div class="form-group">
+                <label for="address">Endereço</label>
+                <input id="address" type="text" placeholder="Rua Exemplo, 123" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group full-width">
+                <label for="payment">Forma de pagamento</label>
+                <select id="payment" required>
+                  <option value="pix">PIX</option>
+                  <option value="card">Cartão de crédito</option>
+                  <option value="boleto">Boleto bancário</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary">Confirmar pedido</button>
+          </form>
+          <div class="checkout-note">
+            <strong>Frete grátis</strong> nas compras acima de R$199. Aproveite o envio rápido e seguro.
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
